@@ -59,7 +59,7 @@ const ProjectCard = ({ project, aosDelay }) => (
           >
              <ExternalLinkIcon />
             {project.links.demo ? 'Live Demo' : 'Demo Coming Soon'}
-          </a>
+          </a>  
         )}
 
         {/* Live Demo (single) */}
